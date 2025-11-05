@@ -156,3 +156,40 @@ MIT License - Free to use, modify, and distribute
 ---
 
 **⚠️ Important:** Review and test all scripts in a staging environment first!
+
+## Project Tracking
+
+Track security implementation progress for your different projects (OST, SenlikBuddy, etc.).
+
+### Quick Start
+
+```bash
+# Copy the template for your project
+cd projects/
+cp project_example.md my-project-name.md
+
+# Edit with your project details
+nano my-project-name.md
+
+# Track progress by checking off items
+# This file stays LOCAL (not pushed to Git)
+```
+
+### What's Tracked
+
+Each project can track:
+- ✅ OWASP Top 10 implementation progress
+- ✅ Security scanning results
+- ✅ Infrastructure security (MongoDB, Nginx, Firewall)
+- ✅ CI/CD pipeline status
+- ✅ Incident response readiness
+- ✅ Quarterly security reviews
+
+### Privacy
+
+- `projects/project_example.md` - Template (committed to Git) ✅
+- `projects/README.md` - Instructions (committed to Git) ✅
+- `projects/*.md` - Your actual projects (LOCAL only) ❌
+
+See `projects/README.md` for detailed instructions.
+

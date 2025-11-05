@@ -39,3 +39,15 @@ yarn-error.log
 # Temporary files
 *.tmp
 .cache/
+
+# Project Tracking Files (keep private!)
+# Only project_example.md and README.md are tracked
+projects/*.md
+!projects/README.md
+!projects/project_example.md
+projects/*-project.md
+projects/vps-*.md
+
+# Temporary project files
+projects/*.tmp
+projects/*.backup
